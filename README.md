@@ -32,6 +32,18 @@ En este equipo ya se detecto Qt 6.10.2 en `C:\Qt`. Para recompilar con las misma
 powershell -ExecutionPolicy Bypass -File .\scripts\build_qt.ps1
 ```
 
+## Estructura del repositorio
+
+- `src/`: interfaz en Qt. `MainWindow` arma la intro, el menu y los selectores de personaje, nivel y dificultad; `GameWidget` dibuja y actualiza la partida.
+- `src/model/`: logica del juego: personajes, fisica, combate, objetos, plataformas, control del teclado y agente inteligente.
+- `src/model/niveles/`: `NivelBase` y los dos niveles (`NivelUnoLunar` y `NivelDosCenital`).
+- `resources.qrc`: lista de los recursos que se empaquetan en el ejecutable (sprites, fondos, retratos y sonidos).
+- `assets_menu/` y `eleccion/`: retratos del menu y de la pantalla de eleccion de personaje.
+- `sonidos/`: musica del menu y efectos de golpe y super.
+- Imagenes en la raiz: hojas de sprites de los personajes (`iron_man.png`, `spiderman.png`, `thor.png`, `snoopy.png`, `mau.png`, `yeng.png`), fondos de los niveles y del menu, y el logo.
+- `diagrama_clases_marvel_boxing.svg` y `Momento_II_v2.docx`: diagrama de clases y documento del Momento II.
+- `CMakeLists.txt` y `MarvelBoxing.pro`: las dos formas de compilar el proyecto (CMake o qmake).
+
 ## Controles
 
 - `A` / `D`: mover izquierda y derecha.
